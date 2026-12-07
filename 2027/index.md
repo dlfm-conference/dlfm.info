@@ -10,7 +10,7 @@ title: "DLfM 2027"
 
 ## News
 
-The 14th International Conference on Digital Libraries for Musicology 2027 will be held on Saturday the 11th of September 2027 in Oxford, UK. Home to the University of Oxford, this historic city is less than an hour's train ride from central London by an affordable and frequent service, and has a direct and frequent coach service to London Heathrow Airport. Further travel advice will be provided for those attending DLfM alongside the ISMIR 2027 conference in London. The University of Oxford e-Research Centre are delighted to be hosting DLfM 2027 in central Oxford, continuing their long association with conference. 
+The 14th International Conference on Digital Libraries for Musicology 2027 will be held on Saturday the 11th of September 2027 in Oxford, UK. 
 
 Watch this space for the Call for Papers, planned for release by the 8th of January 2027. Papers will then be due by April 9th, and authors notified of their acceptance status by June 4th. 
 
@@ -24,5 +24,8 @@ in the domain of music and musicology.
      papers link). The committee is data-driven in _data/committee/2027.yml;
      sponsors in _data/sponsors/2027.yml (drop logos in
      assets/sponsors/2027/). -->
+     
+## Location
+Home to the University of Oxford, this historic city is less than an hour's train ride from central London by an affordable and frequent service, and has a direct and frequent coach service to London Heathrow Airport. Further travel advice will be provided for those attending DLfM alongside the ISMIR 2027 conference in London. The University of Oxford e-Research Centre are delighted to be hosting DLfM 2027 in central Oxford, continuing their long association with conference. 
 
 The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
