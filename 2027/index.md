@@ -28,9 +28,9 @@ in the domain of music and musicology.
 Home to the University of Oxford, this historic city is less than an hour's train ride from central London by an affordable and frequent service, and has a direct and frequent coach service to London Heathrow Airport. Further travel advice will be provided for those attending DLfM alongside the ISMIR 2027 conference in London. The University of Oxford e-Research Centre are delighted to be hosting DLfM 2027 in central Oxford, continuing their long association with conference. 
 
 ## Important Dates 
-Call for papers release date: January 8, 2027
-Paper (full paper and short paper) submission deadline: April 9, 2027
-Notification of paper acceptance: June 4, 2027
-Conference: Saturday, September 11th, 2027, at Oxford University, UK
+- Call for papers release date: January 8, 2027
+- Paper (full paper and short paper) submission deadline: April 9, 2027
+- Notification of paper acceptance: June 4, 2027
+- Conference: Saturday, September 11th, 2027, at Oxford University, UK
 
 The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
