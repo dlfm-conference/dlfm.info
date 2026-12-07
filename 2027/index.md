@@ -2,6 +2,7 @@
 layout: landing
 role: landing
 year: 2027
+satellite: "A satellite event of ISMIR 2027"
 title: "DLfM 2027"
 ---
 
