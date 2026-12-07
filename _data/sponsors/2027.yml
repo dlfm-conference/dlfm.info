@@ -1,12 +1,10 @@
 # DLfM 2027 sponsors — drop logos in assets/sponsors/2027/ and list them here.
-name: "Digital Exploration of Lute Tablature Agencies"
+- name: "Digital Exploration of Lute Tablature Agencies"
   logo: /assets/sponsors/2027/DELTA.png
   url: https://www.lmu.de/kunstwissenschaften/de/faecher/musikwissenschaft/forschung/delta/
-
-  name: "Elgars Themes"
+- name: "Elgar's Themes"
   logo: /assets/sponsors/2027/Elgar.png
   url: https://elgar.music.ox.ac.uk/
-
-  name: "Oxford's e-Research Center"
+- name: "Oxford e-Research Centre"
   logo: /assets/sponsors/2027/Oxford.png
   url: https://oerc.ox.ac.uk/
