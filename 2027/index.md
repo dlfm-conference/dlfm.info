@@ -36,4 +36,3 @@ The Microsoft CMT service was used for managing the peer-reviewing process for t
 - **Notification of paper acceptance**: June 4, 2027
 - **Conference**: Saturday, September 11th, 2027, at Oxford University, UK
 
-## Committee
