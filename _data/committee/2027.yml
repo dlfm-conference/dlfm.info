@@ -1,64 +1,44 @@
-# DLfM 2027 organising team and programme committee.
-chairs: [  - role: Programme Chair
-    name: "Chanda VanderHart"
-    affiliation: "University of Continuing Education Krems; University of Music and Performing Arts Vienna"
+# DLfM 2026 organising team and programme committee.
+chairs:
+  - role: Programme Chair
+    name: Chanda VanderHart
+    affiliation: University for Continuing Education Krems / University of Music and Performing Arts Vienna
   - role: General Chair
-    name: "Joshua Neumann"
-    affiliation: "Akademie der Wissenschaften und der Literatur | Mainz"
+    name: Joshua Neumann
+    affiliation: Akademie der Wissenschaften und der Literatur Mainz
   - role: Proceedings Chair
-    name: "Joshua Stutter"
-    affiliation: "Newcastle University"
+    name: Joshua Stutter
+    affiliation: Newcastle University
   - role: Local Chairs
-    name: "David Lewis & Kevin Page"
-    affiliation: "Oxford University"]
-members: [- name: "Anna Maria Matuszewska"
-    affiliation: "Polish Academy of Sciences"
-  - name: "Anna Plaskin"
-    affiliation: "Paderborn University"
-  - name: "Carlos Guedes"
-    affiliation: "NYU Abu Dhabi"
-  - name: "Clemens Gubsch"
-    affiliation: "Austrian Academy of Sciences"
-  - name: "Cory McKay"
-    affiliation: "Marianopolis College"
-  - name: "Cynthia Liem"
-    affiliation: "Delft University of Technology"
-  - name: "David Fiala"
-    affiliation: "Université de Tours, CESR"
-  - name: "David Rizo"
-    affiliation: "University of Alicante"
-  - name: "Davide Andrea Mauro"
-    affiliation: "Paderborn University"
-  - name: "Elsa De Luca"
-    affiliation: "Universidade Nova de Lisboa"
-  - name: "Ewa Łukasik"
-    affiliation: "Poznan University of Technology"
-  - name: "Fabian Moss"
-    affiliation: "Julius-Maximilians-Universität Würzburg"
-  - name: "Francesca Giannetti"
-    affiliation: "Rutgers University"
-  - name: "Ichiro Fujinaga"
-    affiliation: "McGill University"
-  - name: "Jan Hajič, Jr."
-    affiliation: "Charles University"
-  - name: "Kristina Richts-Matthaei"
-    affiliation: "Akademie der Wissenschaften und der Literatur | Mainz"
-  - name: "Laurent Pugin"
-    affiliation: "RISM"
-  - name: "Mark Saccomano"
-    affiliation: "Paderborn University"
-  - name: "Mathieu Giraud"
-    affiliation: "CNRS, Université de Lille"
-  - name: "Paul Gulewycz"
-    affiliation: "Austrian Center for Digital Humanities"
-  - name: "Philippe Rigaux"
-    affiliation: "Cnam"
-  - name: "Philippe Vendrix"
-    affiliation: "CNRS"
-]
-
-
-
+    name: David Lewis and Kevin Page
+    affiliation: Oxford University
 
 members:
+  - { name: Anna Maria Matuszewska, affiliation: Polish Academy of Sciences }
+  - { name: Anna Plaskin, affiliation: Paderborn University }
+  - { name: Carlos Guedes, affiliation: NYU Abu Dhabi }
+  - { name: Clemens Gubsch, affiliation: Austrian Academy of Sciences }
+  - { name: Cory McKay, affiliation: Marianopolis College }
+  - { name: Cynthia Liem, affiliation: Delft University of Technology }
+  - { name: David Fiala, affiliation: Université de Tours, CESR }
+  - { name: David Rizo, affiliation: University of Alicante }
+  - { name: Davide Andrea Mauro, affiliation: Paderborn University }
+  - { name: Elsa De Luca, affiliation: Universidade Nova de Lisboa }
+  - { name: Ewa Łukasik, affiliation: Poznan University of Technology }
+  - { name: Fabian Moss, affiliation: Julius-Maximilians-Universität Würzburg }
+  - { name: Francesca Giannetti, affiliation: Rutgers University }
+  - { name: Ichiro Fujinaga, affiliation: McGill University }
+  - { name: "Jan Hajič, Jr.", affiliation: Charles University }
+  - { name: "Kristina Richts-Matthaei", affiliation: "Akademie der Wissenschaften und der Literatur | Mainz" }
+  - { name: Laurent Pugin, affiliation: RISM Digital Center }
+  - { name: Mark Saccomano, affiliation: Paderborn University }
+  - { name: Mathieu Giraud, affiliation: CNRS, Université de Lille }
+  - { name: Paul Gulewycz, affiliation: Austrian Academy of Sciences }
+  - { name: Philippe Rigaux, affiliation: Cnam }
+  - { name: Philippe Vendrix, affiliation: CNRS }
+  - { name: Yaolong Ju, affiliation: McGill University }
+  - { name: Zeynep Helvaci, affiliation: University of Muenster }
+
+
   
+
