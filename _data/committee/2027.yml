@@ -1,9 +1,5 @@
 # DLfM 2027 organising team and programme committee.
-chairs: []
-members: []
-## Committee
- chairs:
-  - role: Programme Chair
+chairs: [  - role: Programme Chair
     name: "Chanda VanderHart"
     affiliation: "University of Continuing Education Krems; University of Music and Performing Arts Vienna"
   - role: General Chair
@@ -14,10 +10,8 @@ members: []
     affiliation: "Newcastle University"
   - role: Local Chairs
     name: "David Lewis & Kevin Page"
-    affiliation: "Oxford University"
-
-members:
-  - name: "Anna Maria Matuszewska"
+    affiliation: "Oxford University"]
+members: [- name: "Anna Maria Matuszewska"
     affiliation: "Polish Academy of Sciences"
   - name: "Anna Plaskin"
     affiliation: "Paderborn University"
@@ -61,4 +55,10 @@ members:
     affiliation: "Cnam"
   - name: "Philippe Vendrix"
     affiliation: "CNRS"
+]
 
+
+
+
+members:
+  
