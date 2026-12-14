@@ -31,7 +31,7 @@ The University of Oxford e-Research Centre are delighted to be hosting DLfM 2027
 The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
 
 ## Important Dates 
-- **Call for papers**: January 8, 2027
+- **Call for papers**: January, 2027
 - **Paper (full paper and short paper) submission deadline**: April 9, 2027
 - **Notification of paper acceptance**: June 4, 2027
 - **Conference**: Saturday, September 11th, 2027, at Oxford University, UK
