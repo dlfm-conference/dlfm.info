@@ -41,6 +41,7 @@ Membership of the DLfM Steering Committee is open to all previous General Chairs
 Current (2026) members of the DLfM Steering Committee are:
 
 - Claire Arthur, Georgia Institute of Technology
+- Elsa De Luca, CESEM, Nova University Lisbon
 - David Lewis, Goldsmiths University of London
 - Kevin Page (Chair), University of Oxford
 - Laurent Pugin, RISM Digital Center / University of Bern
